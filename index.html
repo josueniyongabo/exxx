@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <div id="container">
+   <div class="product1">
+Computer 
+    </div>
+    <div class="product2">
+     Camera 
+    </div>
+     <div class="product3">
+     Phone  
+    </div>
+     <div class="product4">
+        Printer
+    </div>
+   <caption>OUR PRODUCTS</caption>
+   </div>
+
+<h1 > WELCOME TO ICT TOOLS SHOP</h1>
+<div id="demo">change the conteent of this page</div>
+<button type="button" onclick="loadDOC()">change  content</button>
+<script>
+    function loadDOC(){  
+fetch("about.txt")
+.then(response=>response.text())
+.then(data=>{
+    document.getElementById("demo").innerHTML= data;
+})
+.catch(error=>{
+    console.log("error:",error);
+})
+}
+    
+</script>
+</body>
+</html>
